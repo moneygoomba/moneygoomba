@@ -1,0 +1,28 @@
+# Anthony | Electrical engineering portfolio
+
+My background is in commissioning utility-scale battery storage. These are small, reproducible studies of things I want to understand better: what a fault looks like in the logs, why a current loop gets stuck at a limit, and how much a site can actually deliver after losing equipment.
+
+## Start here
+
+**[Gridyard Studio](https://moneygoomba.github.io/bess-yard-studio/)** · [Source](https://github.com/moneygoomba/bess-yard-studio)  
+Orbit a fictional 32 MW battery yard, jump to the feeder outage and compare how two dispatch policies handle it.
+
+**[Digital Current Loop](https://github.com/moneygoomba/digital-current-loop)**  
+Compare plain PI against back-calculation anti-windup after a deliberately unreachable setpoint. Includes a 27-corner sweep and the response plot.
+
+**[Power Quality Event Lab](https://github.com/moneygoomba/power-quality-event-lab)**  
+Separate a voltage sag from a harmonic burst using RMS, phase-sequence components and a nominal-cycle DFT.
+
+## More engineering notebooks and tools
+
+| Project | Question it answers |
+| --- | --- |
+| [Fleet Replay](https://moneygoomba.github.io/bess-fleet-replay/) · [source](https://github.com/moneygoomba/bess-fleet-replay) | What can an eight-cabinet fleet still deliver during an outage and a thermal derate? |
+| [Fault Replay](https://github.com/moneygoomba/bess-fault-replay) | Which alarms actually line up with an upstream loss once the clocks are aligned? |
+| [State Observer](https://github.com/moneygoomba/bess-state-observer) | Can the charge estimate stay useful during sensor dropouts and spikes? |
+| [Availability Monte Carlo](https://github.com/moneygoomba/bess-availability-monte-carlo) | Why can a split feeder reduce unserved energy but increase shortfall hours? |
+| [Dispatch Lab](https://github.com/moneygoomba/bess-dispatch-lab) | How do efficiency, inverter limits and reserve change an idealized dispatch schedule? |
+| [RC Step Response](https://github.com/moneygoomba/rc-step-response) | Does the LTspice transient match the closed-form RC result? |
+| [Telemetry Check](https://github.com/moneygoomba/bess-telemetry-check) | Can a small parser make heartbeat gaps easier to see? |
+
+These are independent portfolio projects, not university submissions or production control code. All site data is synthetic. Each repo documents what the model does, how to reproduce the output, and where it stops being a good approximation.
