@@ -15,6 +15,12 @@ Compare plain PI against back-calculation anti-windup after a deliberately unrea
 **[Power Quality Event Lab](https://github.com/moneygoomba/power-quality-event-lab)**  
 Separate a voltage sag from a harmonic burst using RMS, phase-sequence components and a nominal-cycle DFT.
 
+## Everyday tools
+
+**[ShiftGap](https://moneygoomba.github.io/shiftgap-check/)** · [Source](https://github.com/moneygoomba/shiftgap-check)
+
+Compare shifts you logged with recorded hours by date. Handles overnight shifts and breaks; no sign-in or upload.
+
 ## More engineering notebooks and tools
 
 | Project | Question it answers |
