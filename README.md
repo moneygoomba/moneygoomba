@@ -21,6 +21,10 @@ Separate a voltage sag from a harmonic burst using RMS, phase-sequence component
 
 Compare shifts you logged with recorded hours by date. Handles overnight shifts and breaks; no sign-in or upload.
 
+**[Log Pair](https://moneygoomba.github.io/log-pair/)** · [Source](https://github.com/moneygoomba/log-pair)
+
+Compare timestamped CSV logs after applying a clock offset. See missing or ambiguous rows with source-line references, without uploading the files.
+
 ## More engineering notebooks and tools
 
 | Project | Question it answers |
